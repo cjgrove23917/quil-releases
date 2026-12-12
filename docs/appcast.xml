@@ -1,8 +1,16 @@
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-    <channel>
-        <title>Quil Software Updates</title>
-        <link>https://cjgrove23917.github.io/quil-releases/appcast.xml</link>
-        <description>Official signed software updates for Quil.</description>
-        <language>en</language>
-    </channel>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Quil Updates</title>
+    <link>https://cjgrove23917.github.io/quil-releases/appcast.xml</link>
+    <description>Signed Quil releases</description>
+    <item>
+      <title>Quil 0.4.4</title>
+      <pubDate>Sat, 12 Dec 2026 18:10:25 GMT</pubDate>
+      <description>First in-app software update test for Quil.</description>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.4.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/cjgrove23917/quil-releases/releases/download/v0.4.4/Quil-0.4.4.zip" length="1820389" type="application/octet-stream" sparkle:edSignature="7+UySEOuO8Fh9WeQZpHugs9V2ATVpu5QSGSz+tVgaMafKKamxsF7yIDXgKnzkjaiYtJxXJVtTlFxwvRk5RUhDA==" />
+    </item>
+  </channel>
 </rss>
